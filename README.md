@@ -2,7 +2,7 @@
 
 A desktop app that predicts a likely **disease from the symptoms a user selects** and suggests which **type of doctor** to see. It uses a Naive Bayes classifier trained on a dataset of 132 symptoms and 41 diseases, with a simple Tkinter interface.
 
-> This is the 2022 starting point that grew into **[Dis-Easify](https://github.com/Shazid08/Dis-Easify)**, a full Django web app covering several diseases.
+> This is the 2022 starting point that grew into **[Dis-Easify-Local](https://github.com/Shazid08/Dis-Easify-Local)** and **[Dis-Easify-Azure](https://github.com/Shazid08/Dis-Easify-Azure)**, full Django web apps covering several diseases.
 
 ## ✨ Features
 
